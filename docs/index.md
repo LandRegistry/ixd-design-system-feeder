@@ -12,9 +12,9 @@ Make things open: it makes things better.  Share early, welcome feedback and col
 
 The pages here will range from initial thoughts and drafts to pages almost 'ready to go'.
 
-Information is created here (in the form we'd expect to pubish in - html/markdown) for sharing openly, to make re-use, and publication to a more formal place easier.
+Information is created here (in the form we'd expect to pubish in - html/markdown) for sharing openly, to make re-use and publication to a more formal place easier.
 
-All information here should be taken as not yet proven, and reach out to the author and Interaction design lead (Andy) for advice before following.  (todo: add an easy way to contact us/authors)
+All information here should be taken as not yet proven, and reach out to the author and Interaction design lead [Andy](https://ukgovernmentdigital.slack.com/team/U0C9RKTCL) for advice before following.  (todo: add an easy way to contact us/authors)
 
 Good practice for each page or topic:
 
@@ -23,14 +23,15 @@ Good practice for each page or topic:
 - say who authored it, and the date and version
 
 
-Please feel free to fork this repo use it for you're purposes,  improve it via a pull request, or reach out - to collaborate on anything here.
+Please feel free to fork this repo use it for your purposes,  improve it via a pull request, or reach out - to collaborate on anything here.
 
 
 [Guide to adding pages](guide)
 
 ## Topic list
 
-list of all pages - which over time will be grouped more usefuly - each time you add a page consider where to put it in the list and feel free to group things.
+list of all pages - each time you add a page consider where to put it in the list and feel free to re-organise the groups.
+
 
 ### Designing Services
 
@@ -60,6 +61,11 @@ Theses should probably go into the all things maps site.  That needs an overhaul
 
 [Conventions for showing and drawing contractual controls on a map](conventions-for-showing-and-drawing-contractual-controls-on-a-map)
 
+### Ai skills
+
+[Designing AI-enabled interactions - idea for a new DDaT Framework Skill](designing-ai-enabled-interactions-ddat-framework-skill)
+
+[Reasoning behind having a new specifc Ai skill](about-ai-interaction-design-skill)
 
 ### Ai prompts
 
